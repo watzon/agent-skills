@@ -9,6 +9,7 @@ Personal skills for [Claude Code](https://docs.anthropic.com/en/docs/claude-code
 | [agent-sdlc](./skills/agent-sdlc/) | Lifecycle for AI coding agents: a router that sends each role or task to a few short, sourced files (spec, writing code, testing, review, delegation, harness) |
 | [artifact](./skills/artifact/) | Publish a report, explainer, dashboard, table, or mockup as a live here.now page |
 | [durable-quality](./skills/durable-quality/) | Standing quality baseline for AI-assisted coding: intent, proof, structure, ownership, and risk-scaled review |
+| [mtg-deckbuilding](./skills/mtg-deckbuilding/) | Build, tune, audit, and upgrade Magic: The Gathering decks from a fixed card collection across 60-card, Commander, Limited, and variant formats |
 | [x-dev-launch](./skills/x-dev-launch/) | Structure developer tool launch posts, benchmark posts, and 45-second product demo scripts for X |
 
 `artifact` routes the form, then loads `here-now` to host the page. Form rules live in `references/`. HTML shells live in `templates/`.
@@ -24,6 +25,7 @@ git clone https://github.com/watzon/agent-skills ~/Projects/personal/agent-skill
 ln -s ~/Projects/personal/agent-skills/skills/agent-sdlc ~/.agents/skills/agent-sdlc
 ln -s ~/Projects/personal/agent-skills/skills/artifact ~/.agents/skills/artifact
 ln -s ~/Projects/personal/agent-skills/skills/durable-quality ~/.agents/skills/durable-quality
+ln -s ~/Projects/personal/agent-skills/skills/mtg-deckbuilding ~/.agents/skills/mtg-deckbuilding
 ln -s ~/Projects/personal/agent-skills/skills/x-dev-launch ~/.agents/skills/x-dev-launch
 ```
 
